@@ -27,3 +27,5 @@ __pycache__/
 *.pyc 
 node_modules/ 
 .env 
+backend/uploads/ 
+backend/__pycache__/ 
